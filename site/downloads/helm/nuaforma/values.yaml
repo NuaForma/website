@@ -1,7 +1,7 @@
 image:
   repository: ghcr.io/nuaforma/nuaforma
-  tag: 0.5.0-alpha.8
-  digest: sha256:6d4d7888d5876fbfb652330e6b10c5e8be249d29136bcc7c3e913394a7206414
+  tag: 0.5.0-alpha.9
+  digest: sha256:ce2505c252a4832a218118c72d7a7ae855be810c6095bb07abe78aea073f3899
 fonts:
   existingClaim: ""
 extensions:

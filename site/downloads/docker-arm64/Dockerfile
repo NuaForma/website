@@ -1,3 +1,3 @@
-FROM ghcr.io/nuaforma/nuaforma:0.5.0-alpha.8
+FROM ghcr.io/nuaforma/nuaforma:0.5.0-alpha.9
 # Retain the runtime, entrypoint, notices and non-root user.
 # Mount operator fonts at runtime rather than copying them into the image.

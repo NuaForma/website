@@ -1,7 +1,7 @@
 {
   "repository": "NuaForma/NuaForma",
-  "sourceCommit": "9ba8f7cc176446ab1dac445b126a588f9d754237",
-  "release": "0.5.0-alpha.8",
+  "sourceCommit": "929786eb005df9539532de604de1eb53a2680760",
+  "release": "0.5.0-alpha.9",
   "validationBoundary": "container",
   "files": {
     "compose.yaml": "9a5c9145be8b7349de20d2c2cc3fc683f89c402e9cf2b3e21560a99f1f5613de",
